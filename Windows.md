@@ -1,0 +1,24 @@
+## Meteor for Windows
+
+Meteor is an open-source platform for building top-quality web apps in a fraction of the time, whether you're an expert developer or just getting started.
+
+This is an unofficial port for Windows.
+
+[Download the latest version Here](https://docs.google.com/file/d/0B4Vwungdd_-RQ281TzNmSmRlOVE/edit?usp=sharing) Latest Version is 0.6.2
+
+## Known Issues
+
+For outstanding issues see [here](https://github.com/sdarnell/meteor/issues)
+
+## Recent Changes
+
+19-Apr 2013: Fixed issue issue with serving static content. Updated 0.6.2 installer with change.
+
+## Previous Releases
+
+* 20-Apr 2013: [Version 0.6.2](https://docs.google.com/file/d/0B4Vwungdd_-RQ281TzNmSmRlOVE/edit?usp=sharing)
+* 18-Apr 2013: Version 0.6.2 - Initial version. Use updated version.
+* 15-Apr 2013: [Version 0.6.1](https://docs.google.com/file/d/0B4Vwungdd_-RWlFMWGh4UjVwUzQ/edit?usp=sharing)
+* 06-Apr 2013: [Replacement fibers.node for 0.5.9/0.5.7](https://docs.google.com/file/d/0B4Vwungdd_-RMGhKdjlXcUNTYk0/edit?usp=sharing)
+* 17-Mar 2013: [Version 0.5.9](https://docs.google.com/file/d/0B4Vwungdd_-RNndQQXFWS3Ayb1U/edit?usp=sharing)
+* 26-Feb 2013: [Version 0.5.7](https://docs.google.com/file/d/0B4Vwungdd_-RbnlmMkk4YllYaFE/edit?usp=sharing)
