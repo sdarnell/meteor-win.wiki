@@ -8,13 +8,13 @@ This is an unofficial port for Windows.
 
 ## Contributors
 
-This port was derived from the work of [Tom Wijsman](https://github.com/TomWij/meteor) and [Mathieu Bouchard](https://github.com/matb33).
+This port was derived from the 0.5.9 port of Meteor by [Tom Wijsman](https://github.com/TomWij/meteor) and [Mathieu Bouchard](https://github.com/matb33).
 
 ## Known Issues
 
-For outstanding issues see [here](https://github.com/sdarnell/meteor/issues)
-
-Applications get created and deployed with a version of 'none'. Whilst this works, it is not ideal.
+* I need a better versioning strategy for releases between meteor releases.
+* For outstanding issues see [here](https://github.com/sdarnell/meteor/issues).
+* Applications get created and deployed with a version of 'none'. Whilst this works, it is not ideal.
 
 ## Recent Changes
 
