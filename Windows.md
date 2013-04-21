@@ -10,13 +10,17 @@ This is an unofficial port for Windows.
 
 For outstanding issues see [here](https://github.com/sdarnell/meteor/issues)
 
+Applications get created and deployed with a version of 'none'. Whilst this works, it is not ideal.
+
 ## Recent Changes
 
-19-Apr 2013: Fixed issue issue with serving static content. Updated 0.6.2 installer with change.
+22-Apr 2013: Fixed deploy and bundle commands. Updated 0.6.2 installer with change.
+19-Apr 2013: Fixed issue with serving static content. Updated 0.6.2 installer with change.
 
 ## Previous Releases
 
-* 20-Apr 2013: [Version 0.6.2](https://docs.google.com/file/d/0B4Vwungdd_-RQ281TzNmSmRlOVE/edit?usp=sharing)
+* 22-Apr 2013: [Version 0.6.2](https://docs.google.com/file/d/0B4Vwungdd_-RQ281TzNmSmRlOVE/edit?usp=sharing) Fixed deploy and bundle commands.
+* 20-Apr 2013: Version 0.6.2 - Fixed static content serving
 * 18-Apr 2013: Version 0.6.2 - Initial version. Use updated version.
 * 15-Apr 2013: [Version 0.6.1](https://docs.google.com/file/d/0B4Vwungdd_-RWlFMWGh4UjVwUzQ/edit?usp=sharing)
 * 06-Apr 2013: [Replacement fibers.node for 0.5.9/0.5.7](https://docs.google.com/file/d/0B4Vwungdd_-RMGhKdjlXcUNTYk0/edit?usp=sharing)
