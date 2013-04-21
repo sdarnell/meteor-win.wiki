@@ -6,6 +6,10 @@ This is an unofficial port for Windows.
 
 [Download the latest version Here](https://docs.google.com/file/d/0B4Vwungdd_-RQ281TzNmSmRlOVE/edit?usp=sharing) Latest Version is 0.6.2
 
+## Contributors
+
+This port was derived from the work of [Tom Wijsman](https://github.com/TomWij/meteor) and [Mathieu Bouchard](https://github.com/matb33).
+
 ## Known Issues
 
 For outstanding issues see [here](https://github.com/sdarnell/meteor/issues)
