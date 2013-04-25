@@ -6,6 +6,8 @@ This is an unofficial port for Windows.
 
 [Download the latest version Here](https://docs.google.com/file/d/0B4Vwungdd_-RbGlzVmN6RzYyQ3M/edit?usp=sharing) Latest Version is 0.6.2.1
 
+Please manually uninstall previous 0.6.2 versions before installing this version. (Windows installer ignores the 4th component of version numbers)
+
 ## Contributors
 
 This port was derived from the 0.5.9 port of Meteor by [Tom Wijsman](https://github.com/TomWij/meteor) and [Mathieu Bouchard](https://github.com/matb33).
