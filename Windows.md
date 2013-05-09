@@ -4,7 +4,7 @@ Meteor is an open-source platform for building top-quality web apps in a fractio
 
 This is an unofficial port for Windows.
 
-[Download the latest version Here](https://docs.google.com/file/d/0B4Vwungdd_-ReFIxSHo2enliZnM/edit?usp=sharing) Latest Version is 0.6.2.1-rev2
+[Download the latest version Here](https://docs.google.com/uc?export=download&id=0B4Vwungdd_-ReFIxSHo2enliZnM) Latest Version is 0.6.2.1-rev2
 
 Please manually uninstall previous 0.6.2 or 0.6.2.1 versions before installing this version. (Windows installer ignores the 4th component of version numbers)
 
@@ -38,7 +38,7 @@ This port was derived from the 0.5.9 port of Meteor by [Tom Wijsman](https://git
 
 ## Previous Releases
 
-* 09-May 2013: [Version 0.6.2.1-rev2](https://docs.google.com/file/d/0B4Vwungdd_-ReFIxSHo2enliZnM/edit?usp=sharing) - Fix for WinXP avoid use of symlinks
+* 09-May 2013: [Version 0.6.2.1-rev2](https://docs.google.com/uc?export=download&id=0B4Vwungdd_-ReFIxSHo2enliZnM) - Fix for WinXP avoid use of symlinks
 * 25-Apr 2013: [Version 0.6.2.1](https://docs.google.com/file/d/0B4Vwungdd_-RbGlzVmN6RzYyQ3M/edit?usp=sharing) - Included github auth fix from meteor 0.6.2.1 
 * 22-Apr 2013: [Version 0.6.2](https://docs.google.com/file/d/0B4Vwungdd_-RQ281TzNmSmRlOVE/edit?usp=sharing) - Fixed deploy and bundle commands.
 * 20-Apr 2013: Version 0.6.2 - Fixed static content serving
