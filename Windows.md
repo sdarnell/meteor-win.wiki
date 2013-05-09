@@ -27,6 +27,7 @@ This port was derived from the 0.5.9 port of Meteor by [Tom Wijsman](https://git
 * I need a better versioning strategy for releases between meteor releases.
 * For outstanding issues see [here](https://github.com/sdarnell/meteor/issues).
 * Applications get created and deployed with a version of 'none'. Whilst this works, it is not ideal.
+* The warehouse form of deployment isn't currently supported - just fixed version MSIs for now.
 
 ## Recent Changes
 
