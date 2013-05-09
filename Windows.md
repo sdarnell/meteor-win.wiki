@@ -4,11 +4,21 @@ Meteor is an open-source platform for building top-quality web apps in a fractio
 
 This is an unofficial port for Windows.
 
-[Download the latest version Here](https://docs.google.com/file/d/0B4Vwungdd_-RbGlzVmN6RzYyQ3M/edit?usp=sharing) Latest Version is 0.6.2.1
+[Download the latest version Here](https://docs.google.com/uc?export=download&id=0B4Vwungdd_-ReFIxSHo2enliZnM) Latest Version is 0.6.2.1-rev2
 
-Please manually uninstall previous 0.6.2 versions before installing this version. (Windows installer ignores the 4th component of version numbers)
+Please manually uninstall previous 0.6.2 or 0.6.2.1 versions before installing this version. (Windows installer ignores the 4th component of version numbers)
+
+## Platform Support
+
+* Win7 (x86 and x64): all builds OK, but please use at least 0.6.2
+* Win2008, Win2008R2: Untested, expected to work
+* WinXP (x86 and x64): use at least 0.6.2.1-rev2
+* Win8/WinServer2012: Untested
+* Vista/Win2000: Untested
 
 ## Contributors
+
+Hi, I'm [Stephen Darnell](https://github.com/sdarnell) and your maintainer, please sit back and enjoy the ride.
 
 This port was derived from the 0.5.9 port of Meteor by [Tom Wijsman](https://github.com/TomWij/meteor) and [Mathieu Bouchard](https://github.com/matb33).
 
@@ -20,12 +30,14 @@ This port was derived from the 0.5.9 port of Meteor by [Tom Wijsman](https://git
 
 ## Recent Changes
 
+* 09-May 2013: Avoid use of symlinks (now works on WinXP). Improve meteor.bat, and recursive delete code. 
 * 25-Apr 2013: Take 0.6.2.1 changes (fix github auth)
 * 22-Apr 2013: Fixed deploy and bundle commands. Updated 0.6.2 installer with change.
 * 19-Apr 2013: Fixed issue with serving static content. Updated 0.6.2 installer with change.
 
 ## Previous Releases
 
+* 09-May 2013: [Version 0.6.2.1-rev2](https://docs.google.com/uc?export=download&id=0B4Vwungdd_-ReFIxSHo2enliZnM) - Fix for WinXP avoid use of symlinks
 * 25-Apr 2013: [Version 0.6.2.1](https://docs.google.com/file/d/0B4Vwungdd_-RbGlzVmN6RzYyQ3M/edit?usp=sharing) - Included github auth fix from meteor 0.6.2.1 
 * 22-Apr 2013: [Version 0.6.2](https://docs.google.com/file/d/0B4Vwungdd_-RQ281TzNmSmRlOVE/edit?usp=sharing) - Fixed deploy and bundle commands.
 * 20-Apr 2013: Version 0.6.2 - Fixed static content serving
