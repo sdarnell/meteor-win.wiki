@@ -8,6 +8,8 @@ This is an unofficial port for Windows.
 
 Please manually uninstall previous 0.6.2 or 0.6.2.1 versions before installing this version. (Windows installer ignores the 4th component of version numbers)
 
+Note that there is an alternative method to run Meteor on Windows using a Vagrant Linux virtual machine. If you feel this may be better for you, have a look [here](https://github.com/shoebappa/vagrant-meteor-windows). 
+
 ## Platform Support
 
 * Win7 (x86 and x64): all builds OK, but please use at least 0.6.2
