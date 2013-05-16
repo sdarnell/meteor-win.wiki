@@ -4,7 +4,7 @@ Meteor is an open-source platform for building top-quality web apps in a fractio
 
 This is an unofficial port for Windows.
 
-[Download the latest version Here](https://docs.google.com/uc?export=download&id=0B4Vwungdd_-RWVR3RXBVVGw0dTA) Latest Version is 0.6.3
+[Download the latest version Here](https://docs.google.com/uc?export=download&id=0B4Vwungdd_-RWVR3RXBVVGw0dTA) Latest Version is 0.6.3.1
 
 Note that there is an alternative method to run Meteor on Windows using a Vagrant Linux virtual machine. If you feel this may be better for you, have a look [here](http://win.meteor.com/). 
 
@@ -33,7 +33,7 @@ This port was derived from the 0.5.9 port of Meteor by [Tom Wijsman](https://git
 
 ## Recent Changes
 
-* 16-May 2013: Updated to Meteor 0.6.3
+* 16-May 2013: Updated to Meteor 0.6.3 and then 0.6.3.1
 * 09-May 2013: Avoid use of symlinks (now works on WinXP). Improve meteor.bat, and recursive delete code. 
 * 25-Apr 2013: Take 0.6.2.1 changes (fix github auth)
 * 22-Apr 2013: Fixed deploy and bundle commands. Updated 0.6.2 installer with change.
@@ -41,7 +41,7 @@ This port was derived from the 0.5.9 port of Meteor by [Tom Wijsman](https://git
 
 ## Previous Releases
 
-* 16-May 2013: [Version 0.6.3](https://docs.google.com/uc?export=download&id=0B4Vwungdd_-RWVR3RXBVVGw0dTA) - Updated to Meteor 0.6.3
+* 16-May 2013: [Version 0.6.3.1](https://docs.google.com/uc?export=download&id=0B4Vwungdd_-RWVR3RXBVVGw0dTA) - Updated to Meteor 0.6.3.1
 * 09-May 2013: [Version 0.6.2.1-rev2](https://docs.google.com/uc?export=download&id=0B4Vwungdd_-ReFIxSHo2enliZnM) - Fix for WinXP avoid use of symlinks
 * 25-Apr 2013: [Version 0.6.2.1](https://docs.google.com/file/d/0B4Vwungdd_-RbGlzVmN6RzYyQ3M/edit?usp=sharing) - Included github auth fix from meteor 0.6.2.1 
 * 22-Apr 2013: [Version 0.6.2](https://docs.google.com/file/d/0B4Vwungdd_-RQ281TzNmSmRlOVE/edit?usp=sharing) - Fixed deploy and bundle commands.
