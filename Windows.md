@@ -4,7 +4,7 @@ Meteor is an open-source platform for building top-quality web apps in a fractio
 
 This is an unofficial port for Windows.
 
-[Download the latest version Here](https://docs.google.com/uc?export=download&id=0B4Vwungdd_-RWVR3RXBVVGw0dTA) Latest Version is 0.6.3.1
+[Download the latest version Here](https://docs.google.com/uc?export=download&id=0B4Vwungdd_-RYnRaNE04SUZuZ00) Latest Version is 0.6.3.1-multimongo
 
 Note that there is an alternative method to run Meteor on Windows using a Vagrant Linux virtual machine. If you feel this may be better for you, have a look [here](http://win.meteor.com/). 
 
@@ -15,6 +15,11 @@ Note that there is an alternative method to run Meteor on Windows using a Vagran
 * WinXP (x86 and x64): use at least 0.6.2.1-rev2, 0.6.3
 * Win8/WinServer2012: Untested
 * Vista/Win2000: Untested
+
+Since 0.6.3.1-multimongo the version of MongoDB used depends on your platform:
+* v2.0.8-386 (32-bit) for Windows XP, 2000, and 2003
+* v2.4.3-x86_64-2008plus for 64-bit platforms since 2008 R2 (inc. Win7)
+* v2.4.3-x86 (32-bit) for 32-bit platforms and Vista or 2008 R1
 
 ## Contributors
 
@@ -29,10 +34,11 @@ This port was derived from the 0.5.9 port of Meteor by [Tom Wijsman](https://git
 * Applications get created and deployed with a version of 'none'. Whilst this works, it is not ideal.
 * The warehouse form of deployment isn't currently supported - just fixed version MSIs for now.
 * The sheer number of files mean the MSI install is much slower (and bigger) than expected.
-* Still using an older version of Mongodb to enable support for Windows XP (Mongodb no longer supports XP)
+* ~~Still using an older version of Mongodb to enable support for Windows XP (Mongodb no longer supports XP)~~
 
 ## Recent Changes
 
+* 18-May 2013: Pick the best mongodb at runtime (XP gets a legacy version, and newer x64 platforms get the latest x64 version) 
 * 16-May 2013: Updated to Meteor 0.6.3 and then 0.6.3.1
 * 09-May 2013: Avoid use of symlinks (now works on WinXP). Improve meteor.bat, and recursive delete code. 
 * 25-Apr 2013: Take 0.6.2.1 changes (fix github auth)
@@ -41,6 +47,7 @@ This port was derived from the 0.5.9 port of Meteor by [Tom Wijsman](https://git
 
 ## Previous Releases
 
+* 18-May 2013: [Version 0.6.3.1-multimongo](https://docs.google.com/uc?export=download&id=0B4Vwungdd_-RYnRaNE04SUZuZ00) - Picks best mongod for your platform at runtime (e.g. Win7 x64 now uses MongoDB 2.4.3-x86_64-2008plus)
 * 16-May 2013: [Version 0.6.3.1](https://docs.google.com/uc?export=download&id=0B4Vwungdd_-RWVR3RXBVVGw0dTA) - Updated to Meteor 0.6.3.1
 * 09-May 2013: [Version 0.6.2.1-rev2](https://docs.google.com/uc?export=download&id=0B4Vwungdd_-ReFIxSHo2enliZnM) - Fix for WinXP avoid use of symlinks
 * 25-Apr 2013: [Version 0.6.2.1](https://docs.google.com/file/d/0B4Vwungdd_-RbGlzVmN6RzYyQ3M/edit?usp=sharing) - Included github auth fix from meteor 0.6.2.1 
