@@ -6,6 +6,8 @@ This is an unofficial port for Windows.
 
 [Download the latest version Here](https://copy.com/sHnP3F6neUTI/Meteor_0.6.3.1-rev3.msi?download=1) Latest Version is 0.6.3.1-rev3
 
+Please uninstall any 0.6.3.* version of Meteor first.
+
 Note that there is an alternative method to run Meteor on Windows using a Vagrant Linux virtual machine. If you feel this may be better for you, have a look [here](http://win.meteor.com/). 
 
 ## Platform Support
