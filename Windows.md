@@ -4,9 +4,9 @@ Meteor is an open-source platform for building top-quality web apps in a fractio
 
 This is an unofficial port for Windows.
 
-[Download the latest version Here](https://copy.com/WmreTgERHJEd/Meteor_0.6.3.1-rev4.msi?download=1) Latest Version is 0.6.3.1-rev4
+[Download the latest version Here](https://copy.com/4Oh7ybf07e6I/Meteor_0.6.4-rev1.msi?download=1) Latest Version is 0.6.4-rev1
 
-Please uninstall any 0.6.3.* version of Meteor first.
+Please uninstall any 0.6.4.* version of Meteor first.
 
 Note that there is an alternative method to run Meteor on Windows using a Vagrant Linux virtual machine. If you feel this may be better for you, have a look [here](http://win.meteor.com/). 
 
@@ -40,6 +40,7 @@ This port was derived from the 0.5.9 port of Meteor by [Tom Wijsman](https://git
 
 ## Recent Changes
 
+* 11-Jun 2013: Update to core meteor 0.6.4 (auth changes, and some package updates: connect, http-proxy, underscore).
 * 09-Jun 2013: Improvements to re-starting on file changes, and enable Win7 compatibility mode on Win8.
 * 23-May 2013: Fixed path issue with bundling packages [Issue#5](https://github.com/sdarnell/meteor/issues/5)
 * 18-May 2013: Pick the best mongodb at runtime (XP gets a legacy version, and newer x64 platforms get the latest x64 version) 
@@ -51,6 +52,7 @@ This port was derived from the 0.5.9 port of Meteor by [Tom Wijsman](https://git
 
 ## Previous Releases
 
+* 11-Jun 2013: [Version 0.6.4-rev1](https://copy.com/4Oh7ybf07e6I/Meteor_0.6.4-rev1.msi?download=1) Update to core meteor 0.6.4 (auth changes, and some package updates: connect, http-proxy, underscore).
 * 09-Jun 2013: [Version 0.6.3.1-rev4](https://copy.com/WmreTgERHJEd/Meteor_0.6.3.1-rev4.msi?download=1) Improvements to re-starting on file changes, and enable Win7 compatibility mode on Win8.
 * 23-May 2013: [Version 0.6.3.1-rev3](https://copy.com/sHnP3F6neUTI/Meteor_0.6.3.1-rev3.msi?download=1) 0.6.3.1 multimongo with fix for bundling packages [Issue#5](https://github.com/sdarnell/meteor/issues/5)
 * 18-May 2013: [Version 0.6.3.1-multimongo](https://docs.google.com/uc?export=download&id=0B4Vwungdd_-RYnRaNE04SUZuZ00) - Picks best mongod for your platform at runtime (e.g. Win7 x64 now uses MongoDB 2.4.3-x86_64-2008plus)
