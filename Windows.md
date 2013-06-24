@@ -4,7 +4,7 @@ Meteor is an open-source platform for building top-quality web apps in a fractio
 
 This is an unofficial port for Windows.
 
-[Download the latest version Here](https://copy.com/4Oh7ybf07e6I/Meteor_0.6.4-rev1.msi?download=1) Latest Version is 0.6.4-rev1
+[Download the latest version Here](https://dl.dropboxusercontent.com/s/itlj5n5wnbna1lz/Meteor_0.6.4-rev1.msi) Latest Version is 0.6.4-rev1
 
 Please uninstall any 0.6.4.* version of Meteor first.
 
