@@ -8,7 +8,9 @@ This is an unofficial port for Windows.
 
 Please uninstall any 0.6.4.* version of Meteor first.
 
-Note that there is an alternative method to run Meteor on Windows using a Vagrant Linux virtual machine. If you feel this may be better for you, have a look [here](http://win.meteor.com/). 
+Note that there is an alternative method to run Meteor on Windows using a Vagrant Linux virtual machine. If you feel this may be better for you, have a look [here](http://win.meteor.com/).
+
+Experimental installer (uses warehouse), just run: [LaunchMeteor.exe](https://win-install.meteor.com/LaunchMeteor.exe)
 
 ## Platform Support
 
