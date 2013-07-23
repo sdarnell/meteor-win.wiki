@@ -4,7 +4,7 @@ Meteor is an open-source platform for building top-quality web apps in a fractio
 
 This is an unofficial port for Windows.
 
-[Download the latest version Here](https://dl.dropboxusercontent.com/s/itlj5n5wnbna1lz/Meteor_0.6.4-rev1.msi) Latest Version is 0.6.4-rev1
+[Download the latest version Here](https://copy.com/b8J7z1DPnxsG/Meteor_0.6.4.1-win1.msi?download=1) Latest Version is 0.6.4.1-win1
 
 Please uninstall any 0.6.4.* version of Meteor first.
 
@@ -42,6 +42,7 @@ This port was derived from the 0.5.9 port of Meteor by [Tom Wijsman](https://git
 
 ## Recent Changes
 
+* 23-Jul-2013: Update to core meteor 0.6.4.1 (security fix to bson)
 * 11-Jun 2013: Update to core meteor 0.6.4 (auth changes, and some package updates: connect, http-proxy, underscore).
 * 09-Jun 2013: Improvements to re-starting on file changes, and enable Win7 compatibility mode on Win8.
 * 23-May 2013: Fixed path issue with bundling packages [Issue#5](https://github.com/sdarnell/meteor/issues/5)
@@ -54,6 +55,7 @@ This port was derived from the 0.5.9 port of Meteor by [Tom Wijsman](https://git
 
 ## Previous Releases
 
+* 23-Jul-2013: [Version 0.6.4.1-win1](https://copy.com/b8J7z1DPnxsG/Meteor_0.6.4.1-win1.msi?download=1) Update to core meteor 0.6.4.1 (security fix to bson).
 * 11-Jun 2013: [Version 0.6.4-rev1](https://copy.com/4Oh7ybf07e6I/Meteor_0.6.4-rev1.msi?download=1) Update to core meteor 0.6.4 (auth changes, and some package updates: connect, http-proxy, underscore).
 * 09-Jun 2013: [Version 0.6.3.1-rev4](https://copy.com/WmreTgERHJEd/Meteor_0.6.3.1-rev4.msi?download=1) Improvements to re-starting on file changes, and enable Win7 compatibility mode on Win8.
 * 23-May 2013: [Version 0.6.3.1-rev3](https://copy.com/sHnP3F6neUTI/Meteor_0.6.3.1-rev3.msi?download=1) 0.6.3.1 multimongo with fix for bundling packages [Issue#5](https://github.com/sdarnell/meteor/issues/5)
