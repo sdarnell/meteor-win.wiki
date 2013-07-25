@@ -10,7 +10,9 @@ Please uninstall any 0.6.4.* version of Meteor first.
 
 Note that there is an alternative method to run Meteor on Windows using a Vagrant Linux virtual machine. If you feel this may be better for you, have a look [here](http://win.meteor.com/).
 
-Experimental installer (uses warehouse), just run: [LaunchMeteor.exe](https://win-install.meteor.com/LaunchMeteor.exe)
+Experimental installer (uses warehouse), just run: [LaunchMeteor.exe](https://win-install.meteor.com/LaunchMeteor.exe) (supporting release 0.6.4.1)
+
+NB If you used the experimental installer before 26-July-2013 it had a small typo which prevents it upgrading successfully. To work-around this, please just delete the .meteor directory under %LOCALAPPDATA% and re-run LaunchMeteor.
 
 ## Platform Support
 
