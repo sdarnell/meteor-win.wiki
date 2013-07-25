@@ -37,13 +37,14 @@ This port was derived from the 0.5.9 port of Meteor by [Tom Wijsman](https://git
 
 * I need a better versioning strategy for releases between meteor releases.
 * For outstanding issues see [here](https://github.com/sdarnell/meteor/issues).
-* Applications get created and deployed with a version of 'none'. Whilst this works, it is not ideal.
-* The warehouse form of deployment isn't currently supported - just fixed version MSIs for now.
+* ~~Applications get created and deployed with a version of 'none'. Whilst this works, it is not ideal.~~ Use warehouse version instead.
+* ~~The warehouse form of deployment isn't currently supported - just fixed version MSIs for now.~~
 * The sheer number of files mean the MSI install is much slower (and bigger) than expected.
 * ~~Still using an older version of Mongodb to enable support for Windows XP (Mongodb no longer supports XP)~~
 
 ## Recent Changes
 
+* 25-Jul-2013: Updated warehouse install package to 0.6.4.1 and fixed typo that prevented updates from working.
 * 23-Jul-2013: Update to core meteor 0.6.4.1 (security fix to bson)
 * 11-Jun 2013: Update to core meteor 0.6.4 (auth changes, and some package updates: connect, http-proxy, underscore).
 * 09-Jun 2013: Improvements to re-starting on file changes, and enable Win7 compatibility mode on Win8.
