@@ -1,5 +1,7 @@
 ## Meteor for Windows
 
+UPDATE 21-Aug: 0.6.5 has been released by the Meteor development group but is a massive change from 0.6.4.1. I'm work through the windows port and most things are now working again. I hope to have the windows version available shortly.
+
 Meteor is an open-source platform for building top-quality web apps in a fraction of the time, whether you're an expert developer or just getting started.
 
 This is an unofficial port for Windows.
