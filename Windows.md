@@ -1,20 +1,20 @@
 ## Meteor for Windows
 
-UPDATE 21-Aug: 0.6.5 has been released by the Meteor development group but is a massive change from 0.6.4.1. I'm work through the windows port and most things are now working again. I hope to have the windows version available shortly.
-
 Meteor is an open-source platform for building top-quality web apps in a fraction of the time, whether you're an expert developer or just getting started.
 
 This is an unofficial port for Windows.
 
-[Download the latest version Here](https://copy.com/b8J7z1DPnxsG/Meteor_0.6.4.1-win1.msi?download=1) Latest Version is 0.6.4.1-win1
+To install just run: [LaunchMeteor.exe](https://win-install.meteor.com/LaunchMeteor.exe) (supporting release 0.6.5)
 
-Please uninstall any 0.6.4.* version of Meteor first.
+This will install Meteor to a .meteor directory in your %LOCALAPPDATA% folder (or %APPDATA% on WinXP).
+You may need to add exclusions to your firewall for the node.exe program in there.
+
+If you previously installed Meteor via the MSIs, I suggest that you uninstall them first (or be careful about which meteor.bat file you end up selecting).
+
+The previous MSI based Meteor package is still available [Here](https://copy.com/b8J7z1DPnxsG/Meteor_0.6.4.1-win1.msi?download=1) Version 0.6.4.1-win1
+
 
 Note that there is an alternative method to run Meteor on Windows using a Vagrant Linux virtual machine. If you feel this may be better for you, have a look [here](http://win.meteor.com/).
-
-Experimental installer (uses warehouse), just run: [LaunchMeteor.exe](https://win-install.meteor.com/LaunchMeteor.exe) (supporting release 0.6.4.1)
-
-NB If you used the experimental installer before 26-July-2013 it had a small typo which prevents it upgrading successfully. To work-around this, please just delete the .meteor directory under %LOCALAPPDATA% and re-run LaunchMeteor.
 
 ## Platform Support
 
@@ -37,15 +37,16 @@ This port was derived from the 0.5.9 port of Meteor by [Tom Wijsman](https://git
 
 ## Known Issues
 
-* I need a better versioning strategy for releases between meteor releases.
+* `meteor upgrade` needs the version to be specified to get the upgrader to run. If not, just run `meteor add  standard-app-packages`
 * For outstanding issues see [here](https://github.com/sdarnell/meteor/issues).
 * ~~Applications get created and deployed with a version of 'none'. Whilst this works, it is not ideal.~~ Use warehouse version instead.
 * ~~The warehouse form of deployment isn't currently supported - just fixed version MSIs for now.~~
-* The sheer number of files mean the MSI install is much slower (and bigger) than expected.
+* ~~The sheer number of files mean the MSI install is much slower (and bigger) than expected.~~
 * ~~Still using an older version of Mongodb to enable support for Windows XP (Mongodb no longer supports XP)~~
 
 ## Recent Changes
 
+* 23-Aug-2013: Updated to 0.6.5 (just warehouse, no MSI).
 * 25-Jul-2013: Updated warehouse install package to 0.6.4.1 and fixed typo that prevented updates from working.
 * 23-Jul-2013: Update to core meteor 0.6.4.1 (security fix to bson)
 * 11-Jun 2013: Update to core meteor 0.6.4 (auth changes, and some package updates: connect, http-proxy, underscore).
