@@ -46,6 +46,7 @@ This port was derived from the 0.5.9 port of Meteor by [Tom Wijsman](https://git
 
 ## Recent Changes
 
+* 25-Aug-2013: Fixed some long file name issues (improved the situation a bit)
 * 23-Aug-2013: Updated to 0.6.5 (just warehouse, no MSI).
 * 25-Jul-2013: Updated warehouse install package to 0.6.4.1 and fixed typo that prevented updates from working.
 * 23-Jul-2013: Update to core meteor 0.6.4.1 (security fix to bson)
