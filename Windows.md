@@ -11,6 +11,10 @@ You may need to add exclusions to your firewall for the node.exe program in ther
 
 If you previously installed Meteor via the MSIs, I suggest that you uninstall them first (or be careful about which meteor.bat file you end up selecting).
 
+Currently [Meteorite](http://oortcloud.github.io/meteorite/) (meteor package manager) does not support Windows, however there is work in progress to get it working [here](https://github.com/oortcloud/meteorite/pull/224). There are also plans to incorporate a package manager into the core: (from https://github.com/meteor/meteor/wiki/Contributing-to-Meteor)
+
+> We will be folding direct support for Atmosphere packages into Meteor before 1.0. After that, you won't need the separate mrt tool to use or publish them, and updating your application's Meteor release will automatically update each package to its correct version.
+
 The previous MSI based Meteor package is still available [Here](https://copy.com/b8J7z1DPnxsG/Meteor_0.6.4.1-win1.msi?download=1) Version 0.6.4.1-win1
 
 
@@ -37,7 +41,7 @@ This port was derived from the 0.5.9 port of Meteor by [Tom Wijsman](https://git
 
 ## Known Issues
 
-* The installer has problems with NTLM web proxies due to a bug in .Net 2.0.
+* ~~The installer has problems with NTLM web proxies due to a bug in .Net 2.0. Work-around is to download the package separately, or use an app config file. See [Issue20](https://github.com/sdarnell/meteor/issues/20)~~
 * `meteor upgrade` needs the version to be specified to get the upgrader to run. If not, just run `meteor add  standard-app-packages`
 * For outstanding issues see [here](https://github.com/sdarnell/meteor/issues).
 * ~~Applications get created and deployed with a version of 'none'. Whilst this works, it is not ideal.~~ Use warehouse version instead.
