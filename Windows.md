@@ -15,9 +15,6 @@ Currently [Meteorite](http://oortcloud.github.io/meteorite/) (meteor package man
 
 > We will be folding direct support for Atmosphere packages into Meteor before 1.0. After that, you won't need the separate mrt tool to use or publish them, and updating your application's Meteor release will automatically update each package to its correct version.
 
-The previous MSI based Meteor package is still available [Here](https://copy.com/b8J7z1DPnxsG/Meteor_0.6.4.1-win1.msi?download=1) Version 0.6.4.1-win1
-
-
 Note that there is an alternative method to run Meteor on Windows using a Vagrant Linux virtual machine. If you feel this may be better for you, have a look [here](http://win.meteor.com/).
 
 ## Platform Support
