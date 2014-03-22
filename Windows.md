@@ -4,7 +4,7 @@ Meteor is an open-source platform for building top-quality web apps in a fractio
 
 This is an unofficial port for Windows.
 
-To install just run: [LaunchMeteor.exe](https://win-install.meteor.com/LaunchMeteor.exe) (supporting release 0.7.1.2)
+To install just run: [LaunchMeteor.exe](https://win-install.meteor.com/LaunchMeteor.exe) (supporting release 0.7.2)
 
 This will install Meteor to a .meteor directory in your %LOCALAPPDATA% folder (or %APPDATA% on WinXP).
 You may need to add exclusions to your firewall for the node.exe program in there.
@@ -41,16 +41,13 @@ This port was derived from the 0.5.9 port of Meteor by [Tom Wijsman](https://git
 
 ## Known Issues
 
-* ~~The installer has problems with NTLM web proxies due to a bug in .Net 2.0. Work-around is to download the package separately, or use an app config file. See [Issue20](https://github.com/sdarnell/meteor/issues/20)~~
-* `meteor upgrade` needs the version to be specified to get the upgrader to run. If not, just run `meteor add  standard-app-packages`
 * For outstanding issues see [here](https://github.com/sdarnell/meteor/issues).
-* ~~Applications get created and deployed with a version of 'none'. Whilst this works, it is not ideal.~~ Use warehouse version instead.
-* ~~The warehouse form of deployment isn't currently supported - just fixed version MSIs for now.~~
-* ~~The sheer number of files mean the MSI install is much slower (and bigger) than expected.~~
-* ~~Still using an older version of Mongodb to enable support for Windows XP (Mongodb no longer supports XP)~~
 
 ## Recent Changes
 
+* 22-Mar-2014: Updated to 0.7.2
+* 16-Mar-2014: Published blaze-rc1
+* 04-Mar-2014: Published blaze-rc0
 * 02-Mar-2014: Updated to 0.7.1.2 (node 0.10.25)
 * 31-Dec-2013: Updated to 0.7.0.1 (node 0.10.22)
 * 05-Nov-2013: Updated to 0.6.6.3
