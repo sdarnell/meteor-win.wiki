@@ -4,7 +4,7 @@ Meteor is an open-source platform for building top-quality web apps in a fractio
 
 This is an unofficial port for Windows.
 
-To install just run: [LaunchMeteor.exe](https://win-install.meteor.com/LaunchMeteor.exe) (supporting release 0.8.0.1)
+To install just run: [LaunchMeteor.exe](https://win-install.meteor.com/LaunchMeteor.exe) (supporting release 0.8.1.1)
 
 This will install Meteor to a .meteor directory in your %LOCALAPPDATA% folder (or %APPDATA% on WinXP).
 You may need to add exclusions to your firewall for the node.exe program in there.
@@ -40,6 +40,8 @@ This port was derived from the 0.5.9 port of Meteor by [Tom Wijsman](https://git
 
 * For outstanding issues see [here](https://github.com/sdarnell/meteor/issues).
 
+As of 0.8.1 OAuth encryption is not supported.
+
 For some people, fibers asserts. We don't have a solid explanation for this yet, but a work-around that seems to work is to enable a compatibility layer:
 ```
 set __COMPAT_LAYER=WIN7RTM
@@ -49,6 +51,7 @@ set __COMPAT_LAYER=Win2000
 
 ## Recent Changes
 
+* 06-May-2014: Updated to 0.8.1 and 0.8.1.1
 * 24-Apr-2014: Updated to 0.8.0.1
 * 29-Mar-2014: Updated to 0.8.0 (Blaze)
 * 22-Mar-2014: Updated to 0.7.2
