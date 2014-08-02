@@ -4,12 +4,10 @@ Meteor is an open-source platform for building top-quality web apps in a fractio
 
 This is an unofficial port for Windows.
 
-To install just run: [LaunchMeteor.exe](https://win-install.meteor.com/LaunchMeteor.exe) (supporting release 0.8.2)
+To install just run: [LaunchMeteor.exe](https://win-install.meteor.com/LaunchMeteor.exe) (supporting release 0.8.3)
 
 This will install Meteor to a .meteor directory in your %LOCALAPPDATA% folder (or %APPDATA% on WinXP).
 You may need to add exclusions to your firewall for the node.exe program in there.
-
-If you previously installed Meteor via the MSIs, I suggest that you uninstall them first (or be careful about which meteor.bat file you end up selecting).
 
 Currently [Meteorite](http://oortcloud.github.io/meteorite/) (meteor package manager) does not support Windows, however there is work in progress to get it working [here](https://github.com/oortcloud/meteorite/pull/224). There are also plans to incorporate a package manager into the core: (from https://github.com/meteor/meteor/wiki/Contributing-to-Meteor)
 
@@ -40,7 +38,7 @@ This port was derived from the 0.5.9 port of Meteor by [Tom Wijsman](https://git
 
 * For outstanding issues see [here](https://github.com/sdarnell/meteor/issues).
 
-As of 0.8.1 OAuth encryption is not supported.
+As of 0.8.1 OAuth encryption is not supported. This is due to the node-aes encryption package.
 
 For some people, fibers asserts. We don't have a solid explanation for this yet, but a work-around that seems to work is to enable a compatibility layer:
 ```
@@ -51,6 +49,7 @@ set __COMPAT_LAYER=Win2000
 
 ## Recent Changes
 
+* 02-Aug-2014: Updated to 0.8.3 and added meteor.exe next to meteor.bat.
 * 09-Jul-2014: Updated to 0.8.2
 * 23-May-2014: Updated to 0.8.1.3
 * 15-May-2014: Updated to 0.8.1.2
@@ -61,6 +60,9 @@ set __COMPAT_LAYER=Win2000
 * 16-Mar-2014: Published blaze-rc1
 * 04-Mar-2014: Published blaze-rc0
 * 02-Mar-2014: Updated to 0.7.1.2 (node 0.10.25)
+
+## Previous Releases
+
 * 31-Dec-2013: Updated to 0.7.0.1 (node 0.10.22)
 * 05-Nov-2013: Updated to 0.6.6.3
 * 23-Oct-2013: Updated to 0.6.6.2 (node 0.10.21)
@@ -80,9 +82,6 @@ set __COMPAT_LAYER=Win2000
 * 25-Apr 2013: Take 0.6.2.1 changes (fix github auth)
 * 22-Apr 2013: Fixed deploy and bundle commands. Updated 0.6.2 installer with change.
 * 19-Apr 2013: Fixed issue with serving static content. Updated 0.6.2 installer with change.
-
-## Previous Releases
-
 * 23-Jul-2013: [Version 0.6.4.1-win1](https://copy.com/b8J7z1DPnxsG/Meteor_0.6.4.1-win1.msi?download=1) Update to core meteor 0.6.4.1 (security fix to bson).
 * 11-Jun 2013: [Version 0.6.4-rev1](https://copy.com/4Oh7ybf07e6I/Meteor_0.6.4-rev1.msi?download=1) Update to core meteor 0.6.4 (auth changes, and some package updates: connect, http-proxy, underscore).
 * 09-Jun 2013: [Version 0.6.3.1-rev4](https://copy.com/WmreTgERHJEd/Meteor_0.6.3.1-rev4.msi?download=1) Improvements to re-starting on file changes, and enable Win7 compatibility mode on Win8.
