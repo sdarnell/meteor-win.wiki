@@ -23,10 +23,10 @@ Note that there is an alternative method to run Meteor on Windows using a Vagran
 * Win8/WinServer2012: 0.6.3.1 known to work
 * Vista/Win2000: Untested
 
-Since 0.6.3.1-multimongo the version of MongoDB used depends on your platform:
+Since 0.6.3.1-multimongo the version of MongoDB used depends on your platform, currently:
 * v2.0.8-386 (32-bit) for Windows XP, 2000, and 2003
-* v2.4.3-x86_64-2008plus for 64-bit platforms since 2008 R2 (inc. Win7)
-* v2.4.3-x86 (32-bit) for 32-bit platforms and Vista or 2008 R1
+* v2.4.9-x86_64-2008plus for 64-bit platforms since 2008 R2 (inc. Win7)
+* v2.4.9-x86 (32-bit) for 32-bit platforms and Vista or 2008 R1
 
 ## Contributors
 
