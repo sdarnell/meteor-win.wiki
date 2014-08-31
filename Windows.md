@@ -9,6 +9,8 @@ To install just run: [LaunchMeteor.exe](https://win-install.meteor.com/LaunchMet
 This will install Meteor to a .meteor directory in your %LOCALAPPDATA% folder (or %APPDATA% on WinXP).
 You may need to add exclusions to your firewall for the node.exe program in there.
 
+### UPDATE: Work is in progress to port Meteor 0.9.x to Windows. 
+
 Currently [Meteorite](http://oortcloud.github.io/meteorite/) (meteor package manager) does not support Windows, however there is work in progress to get it working [here](https://github.com/oortcloud/meteorite/pull/224). There are also plans to incorporate a package manager into the core: (from https://github.com/meteor/meteor/wiki/Contributing-to-Meteor)
 
 > We will be folding direct support for Atmosphere packages into Meteor before 1.0. After that, you won't need the separate mrt tool to use or publish them, and updating your application's Meteor release will automatically update each package to its correct version.
