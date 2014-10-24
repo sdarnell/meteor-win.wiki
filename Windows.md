@@ -9,11 +9,21 @@ To install just run: [LaunchMeteor.exe](https://win-install.meteor.com/LaunchMet
 This will install Meteor to a .meteor directory in your %LOCALAPPDATA% folder (or %APPDATA% on WinXP).
 You may need to add exclusions to your firewall for the node.exe program in there.
 
-### UPDATE: Work is in progress to port Meteor 0.9.x to Windows. 
+### UPDATE: A release candidate of 0.9.x is available. 
 
-Currently [Meteorite](http://oortcloud.github.io/meteorite/) (meteor package manager) does not support Windows, however there is work in progress to get it working [here](https://github.com/oortcloud/meteorite/pull/224). There are also plans to incorporate a package manager into the core: (from https://github.com/meteor/meteor/wiki/Contributing-to-Meteor)
+To install the release candidate of 0.9.0.1 for Windows follow these steps:
+* Move your existing meteor install out of the way.
+    * `cd %LOCALAPPDATA%`
+    * `ren .meteor .meteor_0.8.3`
+* Download and run: [LaunchMeteor09.exe](https://win-install.meteor.com/LaunchMeteor09.exe)
 
-> We will be folding direct support for Atmosphere packages into Meteor before 1.0. After that, you won't need the separate mrt tool to use or publish them, and updating your application's Meteor release will automatically update each package to its correct version.
+Technically, this release is known by the snappy version: `windows:METEOR@0.9.0.1-rc3`
+
+As far as I can tell most things seem to work including deploying to meteor.com and loading packages such as iron:router. Hopefully you'll have fun, but please raise issues if you find something that doesn't work.
+
+If you need to switch back to 0.8.3, just rename the `.meteor_0.8.3` directory back to `.meteor`.
+
+## Alternatives to native Windows
 
 Note that there is an alternative method to run Meteor on Windows using a Vagrant Linux virtual machine. If you feel this may be better for you, have a look [here](http://win.meteor.com/).
 
@@ -51,6 +61,7 @@ set __COMPAT_LAYER=Win2000
 
 ## Recent Changes
 
+* 24-Oct-2014: 0.9.0.1-rc3
 * 02-Aug-2014: Updated to 0.8.3 and added meteor.exe next to meteor.bat.
 * 09-Jul-2014: Updated to 0.8.2
 * 23-May-2014: Updated to 0.8.1.3
