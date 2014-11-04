@@ -4,12 +4,12 @@ Meteor is an open-source platform for building top-quality web apps in a fractio
 
 This is an unofficial port for Windows.
 
-To install just run: [LaunchMeteor.exe](https://win-install.meteor.com/LaunchMeteor.exe) (supporting release 0.8.3)
+To install just run: [LaunchMeteor.exe](https://win-install.meteor.com/LaunchMeteor.exe) (supporting release 0.8.3 STABLE)
 
 This will install Meteor to a .meteor directory in your %LOCALAPPDATA% folder (or %APPDATA% on WinXP).
 You may need to add exclusions to your firewall for the node.exe program in there.
 
-### UPDATE: A release candidate of 0.9.x is available. 
+### UPDATE: A release candidate of 0.9.x is available (EXPERIMENTAL)
 
 To install the release candidate of 0.9.0.1 for Windows follow these steps:
 * Move your existing meteor install out of the way.
