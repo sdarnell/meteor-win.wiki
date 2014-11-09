@@ -17,7 +17,7 @@ To install the release candidate of 0.9.0.1 for Windows follow these steps:
     * `ren .meteor .meteor_0.8.3`
 * Download and run: [LaunchMeteor09.exe](https://win-install.meteor.com/LaunchMeteor09.exe)
 
-Technically, this release is known by the snappy version: `windows:METEOR@0.9.0.1-rc3`
+Technically, this release is known by the snappy version: `windows:METEOR@0.9.0.1-rc4`
 
 As far as I can tell most things seem to work including deploying to meteor.com and loading packages such as iron:router. Hopefully you'll have fun, but please raise issues if you find something that doesn't work.
 
