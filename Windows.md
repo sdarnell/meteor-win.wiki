@@ -6,7 +6,13 @@ This page is an unofficial port for Windows, and both of the versions below are 
 
 For more information about the **official** Windows preview, see: https://github.com/meteor/meteor/wiki/Preview-of-Meteor-on-Windows
 
-### Meteor 0.8.3 STABLE
+### Official Windows Port
+
+The official Windows preview is in an excellent state and is your best bet to and the following details and links are only here for historical reference.
+
+This is the link you want: https://github.com/meteor/meteor/wiki/Preview-of-Meteor-on-Windows
+
+### Meteor 0.8.3 STABLE (OLD)
 
 Of the unofficial port, this version is probably the most responsive. To install just run: [LaunchMeteor.exe](https://win-install.meteor.com/LaunchMeteor.exe) (supporting release 0.8.3 STABLE)
 
